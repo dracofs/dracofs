@@ -1,5 +1,6 @@
 ## hey there, i'm draco!
-#### i'm a 4th year in cs + math @ [UBC](https://www.ubc.ca/), and i'm currently focused on <br> learning systems design, and how to write large scale code ^w^
+#### i'm a 4th year in cs + math @ [UBC](https://www.ubc.ca/), and i'm currently interning at [Tetra Tech](https://www.tetratech.com/) as a fullstack software developer
+#### after this internship, i plan on pivoting my career towards a more math/finance focused area
 
 ### Projects
 
